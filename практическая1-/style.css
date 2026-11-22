@@ -1,0 +1,228 @@
+/* подключение локального шрифта */
+@font-face {
+    font-family: 'MyCustomFont';
+    src: url('fonts/крутой_шрифт.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14px; 
+    line-height: 1.6;
+    color: #333333;
+    background-color: #f9f9f9;
+    margin: 0 auto;
+    padding: 20px;
+    max-width: 900px;
+    box-sizing: border-box;
+}
+
+/* размеры заголовков */
+h1 {
+    font-family: 'MyCustomFont', sans-serif;
+    font-size: 24px;
+    color: #2c3e50;
+    text-align: center;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 10px;
+    margin-top: 30px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+h2 {
+    font-family: 'MyCustomFont', sans-serif;
+    font-size: 18px; 
+    color: #2980b9;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+h3 {
+    font-size: 16px;
+    color: #34495e;
+    margin-bottom: 10px;
+}
+
+/* стили для содержания */
+.content {
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+    border-left: 4px solid #3498db;
+}
+
+.content h2 {
+    margin-top: 0;
+    font-size: 18px;
+    color: #333;
+}
+
+.content ul {
+    list-style-type: square;
+    padding-left: 20px;
+}
+
+.content a {
+    color: #3498db;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.content a:hover {
+    color: #e74c3c;
+    text-decoration: underline;
+}
+
+/* обтекание картинок */
+.img-left {
+    float: left;
+    margin-right: 15px;
+    margin-bottom: 10px;
+    width: 200px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+
+.img-right {
+    float: right;
+    margin-left: 15px;
+    margin-bottom: 10px;
+    width: 200px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+
+.img-center {
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.clearfix {
+    clear: both;
+}
+
+/* стили для таблицы */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: #ffffff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+table caption {
+    font-weight: bold;
+    font-size: 15px;
+    margin-bottom: 10px;
+    color: #555;
+    text-align: left;
+}
+
+table th, table td {
+    padding: 12px 15px;
+    border: 1px solid #dddddd;
+    text-align: left;
+    vertical-align: middle;
+}
+
+table thead th {
+    background-color: #3498db;
+    color: #ffffff;
+    font-weight: bold;
+    border-bottom: 3px solid #2980b9;
+}
+
+table tbody th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+}
+
+table tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+table tbody tr:hover {
+    background-color: #e8f4fd;
+    transition: background-color 0.3s;
+}
+
+/* списки */
+.standard-list {
+    list-style-type: disc;
+    padding-left: 25px;
+    margin-bottom: 20px;
+}
+
+/* Убираем стандартные точки */
+.image-list {
+    list-style-type: none; 
+    padding-left: 0;
+    margin-bottom: 20px;
+}
+
+
+.image-list li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.list-icon {
+    width: 30px;
+    height: 30px; 
+    margin-right: 10px;  
+    flex-shrink: 0;     
+}
+
+/* подсветка кода */
+pre {
+    background-color: #2d2d2d;
+    color: #f8f8f2;
+    padding: 15px;
+    border-radius: 8px;
+    overflow-x: auto;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 14px;
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.5);
+}
+
+.code-tag { color: #f92672; font-weight: bold; }
+.code-comment { color: #75715e; font-style: italic; }
+.code-var { color: #66d9ef; }
+.code-string { color: #e6db74; }
+.code-keyword { color: #f92672; font-weight: bold; }
+
+
+a[href^="#"] {
+    color: #e67e22;
+    font-weight: bold;
+}
+
+a[target="_blank"] {
+    color: #9b59b6;
+    text-decoration: underline;
+}
+
+
+#used-tags {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px dashed #bdc3c7;
+    margin-top: 30px;
+}
+
+.tags-list {
+    font-family: monospace;
+    background-color: #ecf0f1;
+    padding: 10px;
+    border-radius: 5px;
+    word-wrap: break-word;
+    line-height: 1.8;
+}

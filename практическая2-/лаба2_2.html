@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Задание 2 — Вариант 5 (FlexBox)</title>
+
+    <link rel="stylesheet" href="лаба2_2.css">
+</head>
+<body>
+
+    <div class="page-wrapper">
+        <div class="controls-top">
+            <button type="button" class="btn-res" data-width="320px">320px</button>
+            <button type="button" class="btn-res" data-width="768px">768px</button>
+            <button type="button" class="btn-res active" data-width="1200px">1200px</button>
+        </div>
+        <div class="workspace">
+            <div class="sidebar-left">
+                <label class="grid-toggle">
+                    <span>Сетка:</span>
+                    <input type="checkbox" id="toggle-grid">
+                </label>
+            </div>
+            <div class="container" id="main-container">
+                <div class="grid-overlay" id="grid-overlay"></div>
+
+                <div class="section sec-1">
+                    <div class="cell c-cd5c5c item-1">#CD5C5C</div>
+                    <div class="cell c-dc143c item-2">#DC143C</div>
+                    <div class="cell c-8b0000 item-3">#8B0000</div>
+                </div>
+
+                <div class="section sec-2">
+                    <div class="col-left">
+                        <div class="cell c-ffc0cb">#FFC0CB</div>
+                        <div class="cell c-ff69b4">#FF69B4</div>
+                    </div>
+                    <div class="col-right">
+                        <div class="cell h-2 c-c71585">#C71585</div>
+                    </div>
+                </div>
+
+                <div class="section sec-3">
+                    <div class="green-left">
+                        <div class="row-flex">
+                            <div class="cell c-32cd32 g-1">#32CD32</div>
+                            <div class="cell c-00fa9a g-2">#00FA9A</div>
+                        </div>
+                        <div class="row-flex">
+                            <div class="cell c-2e8b57 g-3">#2E8B57</div>
+                            <div class="cell c-006400 g-4">#006400</div>
+                        </div>
+                        <div class="row-flex">
+                            <div class="cell c-9acd32 g-5">#9ACD32</div>
+                            <div class="cell c-808000 g-6">#808000</div>
+                        </div>
+                    </div>
+                    <div class="green-right">
+                        <div class="cell c-adff2f g-7">#ADFF2F</div>
+                        <div class="cell h-2 c-00ff00 g-8">#00FF00</div>
+                    </div>
+                </div>
+
+                <div class="section sec-4">
+                    <div class="cell c-ffa07a o-1">#FFA07A</div>
+                    <div class="cell c-ff4500 o-2">#FF4500</div>
+                    <div class="cell c-ffa500 o-3">#FFA500</div>
+                </div>
+
+                <div class="section sec-5">
+                    <div class="brown-col-1">
+                        <div class="cell c-bc8f8f b-1">#BC8F8F</div>
+                        <div class="cell c-f4a460 b-2">#F4A460</div>
+                    </div>
+                    <div class="brown-col-2">
+                        <div class="cell h-2 c-d2691e b-3">#D2691E</div>
+                    </div>
+                    <div class="brown-col-3">
+                        <div class="cell c-8b4513 b-4">#8B4513</div>
+                        <div class="row-flex b-subrow">
+                            <div class="cell c-a52a2a b-5">#A52A2A</div>
+                            <div class="cell c-800000 b-6">#800000</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const container = document.getElementById('main-container');
+        const buttons = document.querySelectorAll('.btn-res');
+        const gridCheckbox = document.getElementById('toggle-grid');
+        const gridOverlay = document.getElementById('grid-overlay');
+
+          function buildGrid() {
+            gridOverlay.innerHTML = '';
+            const innerHeight = container.offsetHeight - 30;
+            const rowsCount = Math.round(innerHeight / 100);
+            const totalCells = 12 * rowsCount;
+
+            for (let i = 0; i < totalCells; i++) {
+                const cell = document.createElement('div');
+                cell.className = 'grid-cell';
+                gridOverlay.appendChild(cell);
+            }
+        }
+
+        window.addEventListener('load', buildGrid);
+        window.addEventListener('resize', buildGrid);
+
+        buttons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                buttons.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                
+                const targetWidth = btn.getAttribute('data-width');
+                container.style.width = targetWidth;
+                
+                container.classList.remove('mode-320', 'mode-768', 'mode-1200');
+                if (targetWidth === '320px') container.classList.add('mode-320');
+                if (targetWidth === '768px') container.classList.add('mode-768');
+                if (targetWidth === '1200px') container.classList.add('mode-1200');
+
+                buildGrid();
+            });
+        });
+
+        gridCheckbox.addEventListener('change', () => {
+            if (gridCheckbox.checked) {
+                buildGrid();
+                gridOverlay.style.display = 'flex';
+            } else {
+                gridOverlay.style.display = 'none';
+            }
+        });
+    </script>
+</body>
+</html>

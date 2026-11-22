@@ -1,0 +1,102 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f1f5f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.picture {
+    position: relative;
+    width: 600px;
+    height: 450px;
+    background-color: #bae6fd;
+    border: 2px solid #94a3b8;
+    overflow: hidden;
+}
+
+.sun {
+    position: absolute;
+    top: 35px;
+    right: 45px;
+    width: 65px;
+    height: 65px;
+    background-color: #facc15;
+    border-radius: 50%;
+}
+
+.yacht {
+    position: absolute;
+    bottom: 110px;
+    left: 140px;
+    width: 320px;
+    height: 260px;
+    z-index: 2;
+}
+
+.mast {
+    position: absolute;
+    bottom: 50px;
+    left: 155px;
+    width: 8px;
+    height: 200px;
+    background-color: #78350f;
+}
+
+.flag {
+    position: absolute;
+    top: 10px;
+    left: 125px;
+    width: 0;
+    height: 0;
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+    border-right: 30px solid #ef4444;
+}
+
+.sail-left {
+    position: absolute;
+    bottom: 65px;
+    left: 35px;
+    width: 0;
+    height: 0;
+    border-bottom: 165px solid #ffffff;
+    border-left: 115px solid transparent;
+}
+
+.sail-right {
+    position: absolute;
+    bottom: 65px;
+    left: 168px;
+    width: 0;
+    height: 0;
+    border-bottom: 140px solid #f8fafc;
+    border-right: 110px solid transparent;
+}
+
+.hull {
+    position: absolute;
+    bottom: 0;
+    left: 20px;
+    width: 280px;
+    height: 0;
+    border-top: 50px solid #dc2626;
+    border-left: 35px solid transparent;
+    border-right: 35px solid transparent;
+}
+
+.sea {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 110px;
+    background-color: #0284c7;
+    z-index: 1;
+}
