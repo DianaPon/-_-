@@ -1,0 +1,23 @@
+{
+  "users": [
+    {
+      "login": "diana",
+      "email": "diii@mail.ru",
+      "password": "111",
+      "role": "users",
+      "createdAt": "2026-12-20T06:22:37.985Z",
+      "id": "PQqEGaj6Dyc"
+    }
+  ],
+  "recipes": [
+    {
+      "title": "Рецепт первый",
+      "ingredients": "Хорошее настроение, что-нибудь еще.",
+      "description": "Бонусный рецепт для любимых пользователей.",
+      "authorId": "PQqEGaj6Dyc",
+      "createdAt": "2026-12-20T06:32:45.060Z",
+      "id": "MZ6ft_YpQXA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
