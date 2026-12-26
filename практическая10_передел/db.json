@@ -1,0 +1,43 @@
+{
+  "users": [
+    {
+      "login": "diana",
+      "email": "diii@mail.ru",
+      "password": "111",
+      "role": "admin",
+      "createdAt": "2026-12-20T06:22:37.985Z",
+      "id": "PQqEGaj6Dyc"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "1",
+      "title": "Борщ классический",
+      "ingredients": "свекла, капуста, картофель, морковь, лук, мясо",
+      "description": "Наваристый борщ с говядиной и сметаной.",
+      "image": "/borsch.jpg",
+      "authorId": 0,
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "title": "Паста карбонара",
+      "ingredients": "спагетти, бекон, яйца, сыр пармезан, чеснок",
+      "description": "Итальянская классика за 20 минут.",
+      "image": "/carbonara.jpg",
+      "authorId": 0,
+      "createdAt": "2024-01-02T00:00:00.000Z"
+    }
+  ],
+  "reviews": [
+    {
+      "recipeId": "1",
+      "userId": "PQqEGaj6Dyc",
+      "login": "diana",
+      "text": "вкусно!!",
+      "createdAt": "2026-12-25T15:28:09.071Z",
+      "id": "htlHOJeWi3o"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
